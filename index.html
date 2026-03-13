@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Habiburrahman</title>
+    <meta name="description" content="Personal portfolio of Habiburrahman, Web Developer.">
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <header id="header">
+        <div class="container nav-container">
+            <a href="#hero" class="logo">Habib<span>.</span></a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <div class="container hero-content">
+            <p class="greeting">Hi, I am</p>
+            <h1 class="name">Habiburrahman</h1>
+            <h2 class="tagline">Crafting digital experiences with purpose.</h2>
+            <p class="hero-desc">I'm a passionate web developer focused on creating beautiful, responsive, and
+                functional websites.</p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn btn-primary">View My Work</a>
+                <a href="#contact" class="btn btn-secondary">Contact Me</a>
+            </div>
+        </div>
+        <div class="hero-shape"></div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-image-wrapper">
+                    <!-- Placeholder image via ui-avatars -->
+                    <img src="https://ui-avatars.com/api/?name=Jane+Doe&size=400&background=0D8ABC&color=fff&rounded=true"
+                        alt="Profile Image" class="about-img">
+                    <div class="about-image-backdrop"></div>
+                </div>
+                <div class="about-text">
+                    <h3>Web Developer & Digital Creator</h3>
+                    <p>
+                        Hello! I'm a dedicated web developer with a passion for transforming ideas into reality.
+                        I specialize in building responsive, visually stunning websites that deliver excellent user
+                        experiences.
+                        With a strong foundation in modern web technologies, I strive to write clean, efficient, and
+                        well-documented code.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects-section">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card">
+                    <div class="project-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=600&q=80"
+                            alt="E-Commerce Store" loading="lazy">
+                        <div class="project-overlay">
+                            <a href="#" class="btn btn-outline" aria-label="View Project">View Project</a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Hifdz Tracker</h3>
+                        <p>A full-featured online app for tracking hifdz progress.</p>
+                    </div>
+                </div>
+                <!-- Project 2 -->
+                <div class="project-card">
+                    <div class="project-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=600&q=80"
+                            alt="Dashboard Analytics" loading="lazy">
+                        <div class="project-overlay">
+                            <a href="#" class="btn btn-outline" aria-label="View Project">View Project</a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Boat Water Monitoring</h3>
+                        <p>A data visualization dashboard providing real-time monitoring of water quality.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills-section">
+        <div class="container">
+            <h2 class="section-title">My Skills</h2>
+            <div class="skills-content">
+                <div class="skills-grid">
+                    <div class="skill-item">
+                        <i class="fab fa-html5 skill-icon" style="color: #e34c26;"></i>
+                        <span class="skill-name">HTML5</span>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fab fa-css3-alt skill-icon" style="color: #264de4;"></i>
+                        <span class="skill-name">CSS3</span>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fab fa-js skill-icon" style="color: #f0db4f;"></i>
+                        <span class="skill-name">JavaScript</span>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fas fa-laptop-code skill-icon" style="color: #61dafb;"></i>
+                        <span class="skill-name">Web Dev</span>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fas fa-cogs skill-icon" style="color: #4CAF50;"></i>
+                        <span class="skill-name">Automation</span>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fas fa-bullhorn skill-icon" style="color: #ff4081;"></i>
+                        <span class="skill-name">Digital Marketing</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <p>I'm currently available for freelance work and open to new opportunities. Let's build something
+                        amazing together!</p>
+                    <div class="contact-details">
+                        <div class="contact-detail-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>habibmas2007@gmail.com</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper">
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" placeholder="Habiburrahman">
+                            <span class="error-msg" id="nameError"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" placeholder="[EMAIL_ADDRESS]">
+                            <span class="error-msg" id="emailError"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Your message..."></textarea>
+                            <span class="error-msg" id="messageError"></span>
+                        </div>
+                        <button type="submit" class="btn btn-primary submit-btn">Send Message <i
+                                class="fas fa-paper-plane"></i></button>
+                        <div id="formSuccess" class="form-success hidden">Message sent!</div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="social-links">
+                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            </div>
+            <p class="copyright">&copy; <span id="currentYear"></span> Habiburrahman. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
